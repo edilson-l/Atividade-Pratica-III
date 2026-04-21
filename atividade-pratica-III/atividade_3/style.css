@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex; /* menu + main lado a lado */
+}
+
+/* MENU */
+.menu {
+  width: 220px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+/* ÁREA PRINCIPAL */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column; /* header em cima */
+}
+
+/* HEADER */
+.header {
+  background-color: #3498db;
+  color: white;
+  padding: 20px;
+}
+
+/* CONTEÚDO */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+}
+
+/* LINHA SUPERIOR (3 iguais) */
+.top-cards {
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  flex: 1;
+  background-color: #ecf0f1;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+
+/* LINHA INFERIOR (2 blocos diferentes) */
+.bottom-cards {
+  display: flex;
+  gap: 10px;
+}
+
+/* BLOCO MAIOR */
+.grande {
+  flex: 2;
+}
+
+/* BLOCO MENOR */
+.pequeno {
+  flex: 1;
+}
